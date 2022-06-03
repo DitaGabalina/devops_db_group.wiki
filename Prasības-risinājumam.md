@@ -4,6 +4,11 @@ Arhitektūra
 1. Izveidojam divas nodes ar Apache Cassandra (https://cassandra.apache.org/_/index.html). 
 2. Izveidojam vienu nodi ar Apache HTTPD serveri un PHP?
 
+Prasības Cassandra:
+https://cassandra.apache.org/doc/latest/cassandra/getting_started/installing.html
+
+Ansible Galaxy: https://galaxy.ansible.com/community/cassandra
+
 Demo risinājums
 1. Ielādējam kādu atvērto datu kopu (piemēram, https://dati.ur.gov.lv/register/register.csv) vai https://data.gov.lv/dati/lv/dataset/adresu-punkti Cassandra vienā nodē
 1. Panākam lai abas Cassandra nodes sasinhronizējas, t.i. dati ir pieejami abās nodēs
