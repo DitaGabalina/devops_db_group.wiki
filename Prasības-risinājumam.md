@@ -1,3 +1,5 @@
+![Arhitektūra](https://github.com/DitaGabalina/devops_db_group/blob/7ab04d8134c5354196829a2680dfd3dd7e132392/MD_architect.png)
+
 Arhitektūra
 1. Izveidojam divas nodes ar Apache Cassandra (https://cassandra.apache.org/_/index.html). 
 2. Izveidojam vienu nodi ar Apache HTTPD serveri un PHP?
