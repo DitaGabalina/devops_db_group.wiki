@@ -6,9 +6,12 @@ Demo risinājums
 1. Ielādējam kādu atvērto datu kopu (piemēram, https://dati.ur.gov.lv/register/register.csv) vai https://data.gov.lv/dati/lv/dataset/adresu-punkti Cassandra vienā nodē
 1. Panākam lai abas Cassandra nodes sasinhronizējas, t.i. dati ir pieejami abās nodēs
 1. Pamēģinam parādīt datus ar kādu no programmēšanas valodām (PHP?) no datu bāzes web lapā, izmantojot CQL (https://cassandra.apache.org/doc/latest/cassandra/cql/index.html)
+1. Izslēdzam vienu nodi, pārbaudam vai dati joprojām tiek attēloti
 
 
-
+Lai izveidotu
 1. Izveidojam Terraform skriptu, kas izveido vajadzīgos serverus
 1. Izveidojam Ansible skriptu, kas uzliek standartprogrammatūru https://galaxy.ansible.com/community/cassandra
+1. Izveidojam datu ielādes skriptu
+1. Izveidojam datu parādīšanas skriptu
 
