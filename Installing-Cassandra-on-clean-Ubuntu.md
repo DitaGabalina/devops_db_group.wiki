@@ -4,7 +4,7 @@ See [https://www.cyberithub.com/how-to-install-use-apache-cassandra-on-ubuntu-20
 
 ## Step 1: Prerequisites
 
-* You should have a running Ubuntu Ubuntu 22.04 LTS.
+* You should have a running Ubuntu 22.04 LTS.
 * You should have sudo or root access to run privileged commands.
 * You should have apt or apt-get, curl and tee utility available in your Server.
 * Assuming clean Ubuntu installation
