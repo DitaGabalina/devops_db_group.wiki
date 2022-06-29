@@ -3,3 +3,5 @@ Skat. [Prasības risinājumam](https://github.com/DitaGabalina/devops_db_group/w
 Cassandra: [Apraksts](https://github.com/DitaGabalina/devops_db_group/wiki/Installing-Cassandra-on-clean-Ubuntu)
 
 Zarošanas stratēģija: [Apraksts](https://github.com/DitaGabalina/devops_db_group/wiki/Zaro%C5%A1anas-strat%C4%93%C4%A3ija)
+
+Prezentācija noslēguma lekcijai [pptx]()
