@@ -1,0 +1,1 @@
+EC2 resursi - {pamatkomponente}_EC2, piemēram, apache-ec2, cassandra-ec2. 
