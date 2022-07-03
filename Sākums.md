@@ -6,4 +6,4 @@ Zarošanas stratēģija: [Apraksts](https://github.com/DitaGabalina/devops_db_gr
 
 Prezentācija noslēguma lekcijai [pptx](https://github.com/DitaGabalina/devops_db_group/blob/main/docs/Slaidi.2022.07.04.pptx)
 
-Nosaukumu veidošanas principi: 
+Nosaukumu veidošanas principi: [šeit](https://github.com/DitaGabalina/devops_db_group/wiki/Nosaukumu-veido%C5%A1anas-principi)
