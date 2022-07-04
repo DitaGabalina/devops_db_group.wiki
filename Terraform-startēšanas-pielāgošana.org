@@ -18,7 +18,7 @@ terraform/assets/secrets jāsatur public-key.pub, kas būs publiskā atslēga, k
 
 terraform/assets/secrets jāsatur install-ssh_key.sh. Šeit ir jābūt norādītam kommandām lai importētu ģenerēto publisko atslēgu.
 
-*** Powershell kommandas, kas izmantojamas lai ģenerētu nepieciešamos failus iekš secrets.
+*** Powershell kommandas, kas izmantojamas, lai ģenerētu nepieciešamos failus iekš secrets.
 Palaist no projekta root direktorijas un tad ja secrets mape neeksistē!:
 
 mkdir .\terraform\assets\secrets | cd
